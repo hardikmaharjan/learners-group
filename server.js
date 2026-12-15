@@ -1,4 +1,7 @@
-console.log("Hello World");
-console.log("This is test");
-a = 10
-console.log(a)
+const express = require("express")
+const app = express();
+
+app.get("/",(req,res)=>{
+    res.send("This is group B")
+})
+
