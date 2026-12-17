@@ -5,3 +5,6 @@ app.get("/",(req,res)=>{
     res.send("This is group B")
 })
 
+app.listen()=>{
+    console.log('Connected')
+}
